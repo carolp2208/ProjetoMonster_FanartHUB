@@ -1,0 +1,80 @@
+[
+  {
+    "id": "seed-rayssa",
+    "canId": "rio-punch",
+    "name": "Rayssa",
+    "title": "A Rainha do Carnaval",
+    "author": "Comunidade Hub",
+    "powers": "Carnaval Beat: energia bónus e velocidade com uma música animada.",
+    "quote": "Vamos dançar?",
+    "lore": "Personagem vibrante associada à energia festiva e tropical da lata Rio Punch.",
+    "imageData": "assets/fanarts/3.jpg",
+    "votes": 0,
+    "createdAt": 1733000006000
+  },
+  {
+    "id": "seed-rosie",
+    "canId": "pipeline-punch",
+    "name": "Rosie",
+    "title": "A Rebelde Caprichosa",
+    "author": "Comunidade Hub",
+    "powers": "Rose Magic: liberta uma rajada de rosas mágicas.",
+    "quote": "Precisas de um toque de magia?",
+    "lore": "Estilo urbano rosa e floral alinhado com a lata Pipeline Punch.",
+    "imageData": "assets/fanarts/4.jpg",
+    "votes": 0,
+    "createdAt": 1733000005000
+  },
+  {
+    "id": "seed-kabo",
+    "canId": "original",
+    "name": "Kabo",
+    "title": "Rebelde da Energia",
+    "author": "Comunidade Hub",
+    "powers": "Energy Boost: impulso energético rápido e aceleração explosiva.",
+    "quote": "Tens pressa?",
+    "lore": "Visual preto e verde-néon ligado à energia clássica da lata Monster Energy Original.",
+    "imageData": "assets/fanarts/5.jpg",
+    "votes": 0,
+    "createdAt": 1733000004000
+  },
+  {
+    "id": "seed-kira",
+    "canId": "ultra-white",
+    "name": "Kira",
+    "title": "A Imperatriz do Gelo",
+    "author": "Comunidade Hub",
+    "powers": "Ultra Chill: aumenta a evasão e o HP durante um curto período.",
+    "quote": "Tens frio?",
+    "lore": "Estética branca e prateada associada à clareza e frescura do Zero Ultra.",
+    "imageData": "assets/fanarts/6.jpg",
+    "votes": 0,
+    "createdAt": 1733000003000
+  },
+  {
+    "id": "seed-jax",
+    "canId": "ultra-blue",
+    "name": "Jax",
+    "title": "O Rebelde da Voltagem",
+    "author": "Comunidade Hub",
+    "powers": "Voltage Surge: liberta uma descarga de energia elétrica de alta voltagem.",
+    "quote": "Sentes as faíscas?",
+    "lore": "Descargas azuis e atitude elétrica inspiradas na linha Ultra Blue.",
+    "imageData": "assets/fanarts/7.jpg",
+    "votes": 0,
+    "createdAt": 1733000002000
+  },
+  {
+    "id": "seed-mateo",
+    "canId": "mango-loco",
+    "name": "Mateo",
+    "title": "O Espírito do Festival",
+    "author": "Comunidade Hub",
+    "powers": "Festival Spirit: liberta uma vaga de energia festiva que melhora o estado dos aliados.",
+    "quote": "Hora de celebrar!",
+    "lore": "Paleta festiva laranja e azul associada ao espírito vibrante da lata Mango Loco.",
+    "imageData": "assets/fanarts/8.jpg",
+    "votes": 0,
+    "createdAt": 1733000001000
+  }
+]
